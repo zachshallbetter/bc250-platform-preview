@@ -1,0 +1,27 @@
+name: Board observation
+description: Share a reproducible BC-250 measurement or hardware compatibility result.
+body:
+  - type: markdown
+    attributes:
+      value: Share a reviewed summary or hash for firmware or capture evidence. Keep raw firmware, private captures, serial numbers, and credentials out of the report.
+  - type: input
+    id: board
+    attributes:
+      label: Board and BIOS
+      description: Include the board revision and BIOS version or image digest if known.
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Test environment
+      description: Include the kernel, driver or Mesa version, and whether this was a cold boot or restart.
+    validations:
+      required: true
+  - type: textarea
+    id: observation
+    attributes:
+      label: Measurement and reproduction
+      description: Describe what you measured and include the tool version, commands, and result.
+    validations:
+      required: true
