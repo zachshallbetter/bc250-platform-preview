@@ -1,9 +1,17 @@
 name: Preview checks
 
-on: [push, pull_request]
+on:
+  push:
+    paths-ignore: ['**.md', 'docs/**', 'LICENSE*']
+  pull_request:
+    paths-ignore: ['**.md', 'docs/**', 'LICENSE*']
 
 permissions:
   contents: read
+
+concurrency:
+  group: preview-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: true
 
 jobs:
   preview:
