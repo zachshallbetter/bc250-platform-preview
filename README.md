@@ -1,5 +1,7 @@
 # BC-250 Platform Enablement
 
+> **Archived.** This preview is no longer maintained. All BC-250 research, tools and the simulator below now live in [zachshallbetter/bc250-platform](https://github.com/zachshallbetter/bc250-platform). Open issues and discussions there.
+
 This contributor preview provides an offline model of the ASRock AMD BC-250’s power and fan state transitions. You can run all three examples without a board or firmware image.
 
 ## Run the preview
